@@ -1,0 +1,6 @@
+{
+  "name": "Rocky Hair Salon",
+  "description": "Visit Rocky Hair Salon at Motiaz Royal Fame, Sector 117, Sahibzada Ajit Singh Nagar, Punjab. Experience professional haircuts, beard styling, modern hairstyles, and premium grooming services. Contact us on WhatsApp to book your appointment.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

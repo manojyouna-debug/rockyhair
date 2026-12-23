@@ -1,0 +1,88 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  :root {
+    --navy-deep: #050b1a;
+    --navy-midnight: #08152d;
+    --navy-royal: #10264a;
+    --blue-electric: #1677ff;
+    --blue-neon: #00b7ff;
+    --cyan-glow: #00e5ff;
+    --text-white: #ffffff;
+    --text-silver: #b9c7d9;
+  }
+
+  html {
+    background-color: #050b1a;
+    color: #ffffff;
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    scroll-behavior: smooth;
+    scroll-padding-top: 84px;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: 'Outfit', system-ui, -apple-system, sans-serif;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *, *::before, *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+.glass-navy {
+  background: linear-gradient(145deg, rgba(16, 38, 74, 0.56), rgba(8, 21, 45, 0.78));
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+}
+
+.btn-electric {
+  background: linear-gradient(135deg, #1677ff 0%, #00b7ff 100%);
+  box-shadow: 0 8px 26px -6px rgba(0, 183, 255, 0.45);
+  transition: transform 180ms cubic-bezier(0.16, 1, 0.3, 1), box-shadow 180ms cubic-bezier(0.16, 1, 0.3, 1), filter 180ms ease;
+}
+
+.btn-electric:hover {
+  box-shadow: 0 12px 32px -4px rgba(0, 229, 255, 0.6);
+  filter: brightness(1.06);
+  transform: translateY(-1px);
+}
+
+.btn-electric:active {
+  transform: translateY(0) scale(0.99);
+}
+
+.neon-border-hover {
+  border: 1px solid rgba(0, 183, 255, 0.22);
+  transition: border-color 200ms cubic-bezier(0.16, 1, 0.3, 1), box-shadow 200ms cubic-bezier(0.16, 1, 0.3, 1), transform 200ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.neon-border-hover:hover {
+  border-color: rgba(0, 229, 255, 0.6);
+  box-shadow: 0 0 28px -8px rgba(0, 183, 255, 0.38);
+}
+
+.pb-safe {
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+
+@keyframes rocky-marquee {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+.marquee-track {
+  animation: rocky-marquee 30s linear infinite;
+}
+
